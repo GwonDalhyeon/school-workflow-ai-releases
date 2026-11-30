@@ -2,23 +2,23 @@
   "format": 1,
   "app_id": "school-workflow-ai",
   "channel": "stable",
-  "version": "1.10.4",
-  "released_at": "2026-11-17",
+  "version": "1.10.5",
+  "released_at": "2026-11-30",
   "notes": [
-    "1.10.0으로 올린 뒤 몇 달 전에 받은 쪽지가 업무 후보 Inbox의 `확인할 것`에 `분석 전`으로 갑자기 올라오던 문제를 고쳤습니다. 이제 앱이 쪽지를 가져온 지 7일이 지나도록 분석하지 않은 쪽지는 자동 분석하지 않고 `분석 전`에도 보이지 않습니다. 쪽지는 지우지 않습니다.",
-    "PC를 오래 꺼 두었다가 나중에 가져온 쪽지는 가져온 날부터 7일 안에 그대로 분석합니다."
+    "앱을 열지 않았는데도 `앱 실행에 실패했습니다` 창이 가끔 뜨던 문제를 고쳤습니다. 쪽지를 가져와 AI로 분석하는 동안 마감 알림 검사가 기다리다 멈춘 것이 원인이었습니다. 이제 분석하는 동안에도 마감 알림 검사가 바로 돌아갑니다.",
+    "쪽지 가져오기·Notion 동기화·마감 알림처럼 뒤에서 도는 작업이 실패해도 오류 창을 띄우지 않고 기록만 남깁니다. 마감 알림은 1분 뒤 다시 확인하며, 같은 알림이 두 번 뜨지 않습니다."
   ],
   "schema_version": 5,
   "runtime": "py3.14.6-amd64-badcab5b",
   "app": {
-    "url": "https://github.com/GwonDalhyeon/school-workflow-ai-releases/releases/download/v1.10.4/SchoolWorkflowAI-app-1.10.4.zip",
-    "sha256": "7be7ee183d8272f833269427998b7cab84463d31e0b5f3797f0d26b7ab61eb2d",
-    "size": 1163387
+    "url": "https://github.com/GwonDalhyeon/school-workflow-ai-releases/releases/download/v1.10.5/SchoolWorkflowAI-app-1.10.5.zip",
+    "sha256": "b50992c0e638076b67324efe6f20adff686e58fd36cbf557bbbd11bd3131ca4d",
+    "size": 1164532
   },
   "full": {
-    "url": "https://github.com/GwonDalhyeon/school-workflow-ai-releases/releases/download/v1.10.4/SchoolWorkflowAI-1.10.4.zip",
-    "sha256": "ae15ad776501e2159739edd61a092510ed68d7105e3fdde3f35e4863244ed3af",
-    "size": 21625002
+    "url": "https://github.com/GwonDalhyeon/school-workflow-ai-releases/releases/download/v1.10.5/SchoolWorkflowAI-1.10.5.zip",
+    "sha256": "5edfabd031b5784f563568a4f2b254b4015c3234cfd0dd3b608744ba909b6eac",
+    "size": 21626147
   },
-  "signature": "dd65b2d60b52d6d743d682ce7c14ff77eaf4004e70bf886aa1cfdc5a0e528786952e3376bbc2044265e9766d3aaaf7847aca7955774ad452b74762d79b5bef03"
+  "signature": "f03a62ffd2081363e6f00bd62751261a5de1f0251a80aae8f2c007d9c81849c9ed14100d1495f0b2988219fcc7a273583f56e87a5110a73bc94bc6057b6e8f05"
 }
